@@ -1,0 +1,38 @@
+Run npm run build
+
+> react-example@0.0.0 build
+> vite build
+
+(!) Your Vite config uses features that are unsupported by `configLoader: 'native'`, which is planned to become the default in a future major version of Vite:
+  - `__dirname` (vite.config.ts:22:40). Use `import.meta.dirname` instead
+Set `VITE_CONFIG_NATIVE_IGNORE_WARNING=true` to suppress this warning.
+vite v8.4.0 building client environment for production...
+transforming...
+✓ 22 modules transformed.
+✗ Build failed in 248ms
+error during build:
+Build failed with 1 error:
+
+[UNRESOLVED_IMPORT] Could not resolve './utils/studyGrades' in src/App.tsx
+    ╭─[ src/App.tsx:32:153 ]
+    │
+ 32 │ import { computeDailyGrindDuel, computeDatePureMinutes, computeWeeklyGrindDuel, evaluateDailyStudyGrade, evaluateWeeklyStudyGrade, GRIND_REWARDS } from "./utils/studyGrades";
+    │                                                                                                                                                         ──────────┬──────────  
+    │                                                                                                                                                                   ╰──────────── Module not found.
+    │ 
+    │ Help: 'src/App.tsx' is imported by the following path:
+    │         - src/App.tsx
+    │         - src/main.tsx
+    │         - index.html
+────╯
+
+    at aggregateBindingErrorsIntoJsError (file:///home/runner/work/twa-4/twa-4/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:110:18)
+    at unwrapBindingResult (file:///home/runner/work/twa-4/twa-4/node_modules/rolldown/dist/shared/error-z4CTM_u3.mjs:78:128)
+    at #build (file:///home/runner/work/twa-4/twa-4/node_modules/rolldown/dist/shared/rolldown-CiTwiklC.mjs:121:26)
+    at async buildEnvironment (file:///home/runner/work/twa-4/twa-4/node_modules/vite/dist/node/chunks/node.js:35414:66)
+    at async Object.build (file:///home/runner/work/twa-4/twa-4/node_modules/vite/dist/node/chunks/node.js:35850:19)
+    at async Object.buildApp (file:///home/runner/work/twa-4/twa-4/node_modules/vite/dist/node/chunks/node.js:35847:153)
+    at async CAC.<anonymous> (file:///home/runner/work/twa-4/twa-4/node_modules/vite/dist/node/cli.js:1032:3) {
+  errors: [Getter/Setter]
+}
+Error: Process completed with exit code 1.
